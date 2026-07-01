@@ -8,23 +8,25 @@
 </head>
 <body>
     <div class="holder">
-        <h1>Sum Calculator</h1>
+        <h1> Sum Calculator</h1>
         <div class="inputbox">
             <label>Enter first number</label>
-            <input type="text" id="num1"/>
+            <input type="text" id="num1">
         </div>
-
-        <div class="inputbox">
+        <div >
             <label>Enter second number</label>
-            <input type="text" id="num2"/>
+            <input type="text" id="num2">
         </div>
-
+        <div >
+            <label>Enter third number</label>
+            <input type="text" id="num3">
+        </div>
         <div class="btn">
-            <button onClick ="CalculateSum()">Calculate Sum </button>
-            <button onClick ="clearInput()">Clear</button>
+            <button onclick="calculation()"> + </button>
+            <button onclick="product()"> * </button>
+            <button> C </button>
         </div>
-        <p id="result">This is for the answer:</p>
-
+        <p id="result">This is for the answer</p>
     </div>
     <script src="js/script.js"></script>
 </body>
