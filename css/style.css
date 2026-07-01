@@ -7,7 +7,7 @@ body{
     height: 100vh;
 }   
 .holder{
-    background-color: rgb(174, 141, 204);
+    background-color: rgb(165, 149, 180);
     padding: 30px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0,0,0,0.5);
